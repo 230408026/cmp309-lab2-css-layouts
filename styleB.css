@@ -1,0 +1,44 @@
+/* Version B — Taylan's solution: horizontal row and a fixed bottom-right last box */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: Tahoma, Verdana, sans-serif;
+  background: #ffffff;
+}
+
+.stage {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.tile {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  width: 100px;
+  height: 150px;
+  padding: 10px;
+  font-size: 40px;
+  background-color: #eeeff2;
+  border-left: 10px dotted #d0d0ff;
+}
+
+.tile:hover {
+  cursor: pointer;
+  background-color: yellow;
+  color: goldenrod;
+}
+
+.tile.last {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+}
